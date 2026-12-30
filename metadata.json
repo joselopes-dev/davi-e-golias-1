@@ -1,0 +1,6 @@
+{
+  "name": "Davi e os Juízes",
+  "description": "RPG de ação 2D lateral estilo Boss Rush baseado na jornada de Davi contra o Leão, o Urso, os Juízes e o gigante Golias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
